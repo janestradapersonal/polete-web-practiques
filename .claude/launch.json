@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "polete",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["-e", "const h=require('http'),f=require('fs');const t={'index.html':'text/html','styles.css':'text/css','app.js':'text/javascript','data.js':'text/javascript'};h.createServer((q,r)=>{const n=q.url.split('?')[0].slice(1)||'index.html';if(!t[n]){r.writeHead(404);return r.end()}r.writeHead(200,{'Content-Type':t[n]+';charset=utf-8','Cache-Control':'no-store'});r.end(f.readFileSync(n))}).listen(4173,'127.0.0.1')"],
+      "port": 4173,
+      "url": "http://127.0.0.1:4173"
+    }
+  ]
+}

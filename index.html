@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polete · Bolsa de prácticas</title>
+  <meta name="description" content="Encuentra prácticas y prepara el convenio con tu universidad.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#/">Polete</a>
+      <nav id="nav" aria-label="Principal"></nav>
+      <label class="role">Ver como
+        <select id="role">
+          <option value="alumno">Alumno</option>
+          <option value="empresa">Empresa</option>
+          <option value="universidad">Universidad</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1"></main>
+  <footer class="wrap foot">
+    <p>Prototipo con empresas y personas ficticias. Todo se guarda solo en este navegador: no introduzcas datos reales.</p>
+    <button class="link" data-act="reset">Restablecer la demo</button>
+  </footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
